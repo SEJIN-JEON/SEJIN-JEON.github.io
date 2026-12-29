@@ -5,7 +5,7 @@ layout: homepage
 ## About Me
 I am an Adjunct Professor in School of Liberal Arts, Seoul National University of Science and Technology.
 
-Previously served as a lecturer in Literature, Culture, and Writing at Seoul National University (SNU), the University of Seoul (UOS), and Dankook University (DKU).
+Previously served as a lecturer in Literature, Culture, and Writing at Seoul National University (SNU), University of Seoul (UOS), and Dankook University (DKU).
 My research interests include modern Korean poetry; translation studies; digital humanities and database construction; the cultural and artistic fields of 1930s Gyeongseong; and the study of poetry as a form of “invisible visibility.”
 
 ## Education 
