@@ -5,8 +5,8 @@ layout: homepage
 ## About Me
 I am an Adjunct Professor in School of Liberal Arts, Seoul National University of Science and Technology.
 
-Served as a lecturer in Literature, Culture, and Writing at Seoul National University (SNU), University of Seoul (UOS) and Dankook University (DKU).
-My research focuses on Korean Modern poetry including study of Translation, Digital Humanities, Kyungsung Cultures of 1930s. 
+Previously served as a lecturer in Literature, Culture, and Writing at Seoul National University (SNU), the University of Seoul (UOS), and Dankook University (DKU).
+My research interests include modern Korean poetry; translation studies; digital humanities and database construction; the cultural and artistic fields of 1930s Gyeongseong; and the study of poetry as a form of “invisible visibility.”
 
 ## Education 
 - **Seoul National University**  
@@ -26,6 +26,8 @@ Dissertation Title: “A Study of Incarnatioanl Imagery in the Petry of Jeong Ji
 
 
 ## Journal Articles (Details in CV)
+- **[Oct. 2026]** "The Father's Empty Seat- Narrative Strategy in Kim Eun-sook's Fantasy Dramas", http://dx.doi.org/10.18856/jpn.2026.32.3.014
+- **[AUG. 2026]** "A Study on Data Reedition for Network Analysis of 1930s Artists - Via the Concept of the Scholarly Digital Edition—", http://dx.doi.org/10.22871/mklite.2026..79.001
 - **[Feb. 2026]** "A Preliminary Study on the Database Design for Mystery Literature - Focusing on Korean Detective Novels",  http://dx.doi.org/10.18856/jpn.2026.32.1.002 
 - **[Aug. 2025]** "A Study on the Translation and Publication of Korean Literature into French (3): Focusing on Édition Picquier", http://dx.doi.org/10.23033/inhaks.2025..78.010
 - **[Jun. 2025]** "A Study on Methods of Constructing a Database of Korean Modern Authors - Focusing on Relational Database Design and Its Limitations", http://dx.doi.org/10.17297/rsll.2025.124..007
@@ -38,7 +40,9 @@ Dissertation Title: “A Study of Incarnatioanl Imagery in the Petry of Jeong Ji
 - **[Aug. 2018]** “A Study on the Traces of Ontological Thought in Kim, Chun-Soo’s Early Poems”, https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002379148
 
 ## Presentations 
-- [Co-authored presentation]"The Publication of Korean Literature in French Translation 32): Focusing on Éditions Picquier", 1st Annual Conference 2025 of the The Learned Society Of Korean Modern Literature(한국현대문학회), 2025.02.22.
+- “The Linguistic Architecture of Yi Sang’s Literature and Penrose Figures: The Paradox of Two-Dimensional Art”, 이상문학회 2025 하반기 학술대회, 2025.11.15.
+- “A Distant Reading of the Korean Mystery Genre through Digital Humanities Methods”, 대중서사학회 가을 정기학술대회, 2025.11.15.
+-  [Co-authored presentation]"The Publication of Korean Literature in French Translation 32): Focusing on Éditions Picquier", 1st Annual Conference 2025 of the The Learned Society Of Korean Modern Literature(한국현대문학회), 2025.02.22.
 - “A Study on the Construction and Analysis of the Art Community Network in Kyungsung in the 1930s”, 2nd Kyungsung Colloquium, 경성 디지털 문학지도 공동연구단, 2025.02.07.
 - “Kyungsung’s Play-theory, The Mask of 'Amusement’ and Problems Concealed”, 27th Academic Conference of Chunwon Research Society(춘원연구학회), 2024.03.16.
 - [Co-authored presentation] “Reading Korean Literature in English Translation from a Distance (2)-Classical Literature-”, 28th Conference of The Society for the Translation of Korean Classics(한국고전번역학회), 2023. 06. 30.
@@ -53,7 +57,7 @@ Dissertation Title: “A Study of Incarnatioanl Imagery in the Petry of Jeong Ji
 
 - NRF : Academic Research Fellowship (B Type) (한국연구재단: 인문사회학술연구교수 B유형)
  “A Study on the Aspects of the Synthetic Art Project through the Data Construction and Analysis of the Art Community Network in the 1930s”
- **Position: lead researcher**
+ **Position:  Lead researcher**
 
 - MOE: Domestic Research Group Grants(교육부: 일반공동연구지원사업) 
 “A Convergence Study for Deep-Learning-Based AI Fiction Generation with Human in the Loop” (Research Director: Misun Yun)
